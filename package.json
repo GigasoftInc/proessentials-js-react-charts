@@ -12,8 +12,7 @@
   },
   "license": "SEE LICENSE IN PEJS-LICENSE.md",
   "dependencies": {
-    "proessentials": "^11.1.2",
-    "proessentials-react": "file:../proessentials-react/proessentials-react-11.0.0.tgz",
+    "proessentials-react": "^11.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
