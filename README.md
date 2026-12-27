@@ -10,6 +10,7 @@ state: move the cross-section, and the surface, the heatmap and the line chart f
 
 - [React chart library](https://gigasoft.com/react-chart-library), what the library does and how it compares
 - [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
+- [React candlestick chart with trading signals](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials), Bollinger Bands, RSI, stochastic, signals, popup and cursor
 - [WPF and WinForms charts to React](https://gigasoft.com/wpf-winforms-to-react-charts), the same code in C# and React
 
 ---
