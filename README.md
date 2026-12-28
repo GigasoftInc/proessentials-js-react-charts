@@ -12,6 +12,7 @@ state: move the cross-section, and the surface, the heatmap and the line chart f
 - [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
 - [React candlestick chart with trading signals](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials), Bollinger Bands, RSI, stochastic, signals, popup and cursor
 - [React real-time heatmap](https://github.com/GigasoftInc/react-realtime-heatmap-spectrogram-proessentials), live audio spectrogram with microphone
+- [React 3D surface chart](https://github.com/GigasoftInc/react-3d-surface-chart-webgpu-proessentials), 1.8 million points on WebGPU, or your own picture
 - [WPF and WinForms charts to React](https://gigasoft.com/wpf-winforms-to-react-charts), the same code in C# and React
 
 ---
