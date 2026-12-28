@@ -13,6 +13,8 @@ state: move the cross-section, and the surface, the heatmap and the line chart f
 - [React candlestick chart with trading signals](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials), Bollinger Bands, RSI, stochastic, signals, popup and cursor
 - [React real-time heatmap](https://github.com/GigasoftInc/react-realtime-heatmap-spectrogram-proessentials), live audio spectrogram with microphone
 - [React 3D surface chart](https://github.com/GigasoftInc/react-3d-surface-chart-webgpu-proessentials), 1.8 million points on WebGPU, or your own picture
+- [React high performance chart](https://github.com/GigasoftInc/react-fastest-high-performance-chart-webgpu-proessentials), 100 million points, all new in every frame
+- [React CT and MRI viewer](https://github.com/GigasoftInc/react-ct-mri-dicom-nifti-viewer-proessentials), opens DICOM and NIfTI, with 3D, slices, profile and histogram
 - [WPF and WinForms charts to React](https://gigasoft.com/wpf-winforms-to-react-charts), the same code in C# and React
 
 ---
