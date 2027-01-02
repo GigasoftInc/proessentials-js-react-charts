@@ -52,7 +52,7 @@ section button {
 section button[aria-pressed="true"] { border-color: #409cff; background: #17395e; }
 section h2 span { display: flex; gap: 6px; }
 
-.chart { flex: 1; min-height: 0; }
+.chart { flex: 1; min-height: 0; touch-action: pan-y; }
 .chart .pe-control canvas:focus { outline: none; }
 
 .surface { grid-column: 1; grid-row: 3 / 5; }
